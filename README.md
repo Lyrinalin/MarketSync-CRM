@@ -1,6 +1,7 @@
 # MarketSync Analytics & CRM
 
 *Read this in [English](README.en.md) | [Русский](README.md) | [中文](README.zh.md)*
+
 MarketSync Analytics & CRM — это автоматизированная мини-CRM система, связывающая Google Sheets, маркетплейсы, базу данных PostgreSQL и аналитику в Google BigQuery/Looker Studio. Система предназначена для обработки заказов, синхронизации статусов менеджерами через Google Таблицы и отправки агрегированной суточной статистики в хранилище данных.
 
 ## Бизнес-цель
